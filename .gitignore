@@ -1,5 +1,29 @@
-.venv/
-.env
+
+# Python
 __pycache__/
-*.pyc
-.DS_Store
+*.py[cod]
+*.log
+
+# Virtual environments
+.venv/
+.venv310/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# ChromaDB / generated database
+chroma/
+chroma_db/
+db/
+*.sqlite3
+
+# Temporary files
+temp/
+tmp/
